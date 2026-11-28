@@ -1,20 +1,20 @@
 {% set name = "ovito" %}
 {% set version = "3.17.2" %}
-{% set sha256 = "eee3d45bf2246b79dc915e513a5527e34bfbc316b7dae12df117a4075f77cb1c" %}
+{% set sha256 = "cafa7cc8659d3bd9fe79b702fb0c8e85b05528048df07f220536e8a1d6ea066a" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  - url: https://gitlab.com/stuko/{{ name }}/-/archive/v{{ version }}/{{ name }}-v{{ version }}.tar.gz
+  - url: https://www.ovito.org/download/master/{{ name }}-v{{ version }}.tar.bz2
     sha256: {{ sha256 }}
   - url: https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-1.5.7.tar.gz
     sha256: eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3
     folder: src/3rdparty/zstd
 
 build:
-  number: 0
+  number: 1
 
 requirements:
   build:
@@ -74,7 +74,6 @@ about:
     OVITO is being developed by OVITO GmbH, Germany. 
     The developers offer a separate conda package that also includes the OVITO Python module.
   doc_url: https://www.ovito.org/docs/current/
-  dev_url: https://gitlab.com/stuko/ovito
 
 extra:
   recipe-maintainers:
